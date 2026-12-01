@@ -1,0 +1,26 @@
+/* CSS de la page Accueil seulement. Valeurs dans reglages.css. */
+
+/* Hero : page de visa couleur curcuma, photo en timbre légèrement de travers */
+.hero .timbre { transform:rotate(-1.5deg); margin-bottom:var(--espace-groupe); }
+.hero .timbre img { height:230px; object-fit:cover; }
+.hero h1 { font-size:clamp(30px, 8vw, 38px); }
+.hero .main { margin-top:var(--espace-element); color:var(--couleur-principale); }
+
+/* Catégories : rangées compactes (petit timbre + nom + flèche).
+   2 colonnes ; Coffrets en dernier, centré. */
+.cats { display:grid; grid-template-columns:1fr 1fr; gap:var(--espace-element); }
+.cat { display:flex; align-items:center; gap:var(--espace-element); min-height:64px; padding:var(--espace-lie) var(--espace-element) var(--espace-lie) var(--espace-lie); border:2px solid var(--couleur-contour); border-radius:6px; text-decoration:none; background:var(--couleur-fond); }
+.cat:hover { background:var(--couleur-curcuma-clair); }
+.cat:last-child { grid-column:1 / -1; justify-self:center; width:calc((100% - var(--espace-element)) / 2); } /* Coffrets : seul sur sa ligne, centré */
+.cat .timbre { flex:none; width:52px; transform:rotate(-3deg); }
+.cat .ph { aspect-ratio:1; }
+.cat-nom { flex:1; font:700 var(--texte-normal)/1.2 var(--police-titre); }
+.cat svg { width:18px; height:18px; flex:none; color:var(--couleur-accent); }
+
+/* Notre histoire : photo en timbre */
+.histoire-photo { height:170px; object-fit:cover; }
+.card b { display:block; margin-top:var(--espace-element); font-family:var(--police-titre); }
+/* Recettes : timbres inclinés, note manuscrite de Colette */
+.card .timbre { display:block; transform:rotate(-1.5deg); }
+.grid2 .card:nth-child(even) .timbre { transform:rotate(1.5deg); }
+.card .main { display:block; margin-top:var(--espace-lie); font-size:18px; }

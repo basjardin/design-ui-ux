@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil – La Cave aux Épices</title>
+<link rel="stylesheet" href="assets/css/reglages.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/accueil.css">
+</head>
+<body>
+<!-- DIRECTION
+THESIS: le site est le carnet de route de Colette : chaque produit porte le tampon du pays où elle l'a choisi. Refuse le kraft + noir + vert des épiceries en vrac.
+OWN-WORLD: pages de visa curcuma, encre de tampon indigo, tampons ronds paprika posés de travers, photos en timbres dentelés, bande « par avion » rayée, couverture de passeport indigo en pied de page. Bricolage Grotesque / Atkinson Hyperlegible / Kalam.
+STORY: le visiteur voit que Colette voyage elle-même, croit à l'origine de chaque épice, et achète ou offre un coffret.
+FIRST VIEWPORT: fond curcuma ; photo d'étal en timbre incliné ; titre « Des épices choisies sur place » ; citation manuscrite de Colette ; bouton indigo « Découvrir la boutique ».
+FORM: direction imposée par l'utilisatrice (carnet de voyage), prioritaire sur le tirage ; seed 761e8370.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->
+
+<div id="entete"></div>
+
+<main>
+
+  <!-- HERO : la vitrine -->
+  <section class="sec curcuma hero">
+    <div class="timbre"><img class="ph" src="assets/img/hero.jpg" alt="Étal d'épices en vrac aux couleurs vives"></div>
+    <h1>Des épices choisies sur place, de l'Inde à Madagascar</h1>
+    <p>Depuis 6 ans, Colette part chaque année rencontrer les producteurs. Elle rapporte dans sa boutique normande des épices, des thés, des huiles et des sels qu'on ne trouve pas ailleurs.</p>
+    <p class="main">«&nbsp;Je ne vends que ce que j'ai goûté sur place.&nbsp;»<br>— Colette</p>
+    <a class="btn pri" href="boutique.html">Découvrir la boutique</a>
+  </section>
+
+  <!-- CATÉGORIES (remplies par accueil.js) -->
+  <section class="sec">
+    <h2>Nos produits</h2>
+    <div class="cats" id="cats"></div>
+  </section>
+
+  <!-- NOTRE HISTOIRE -->
+  <section class="sec clair">
+    <h2>Notre histoire</h2>
+    <div class="timbre"><img class="ph histoire-photo" src="assets/img/boutique.jpg" alt="Bocaux d'épices alignés sur une table"></div>
+    <p>Tout a commencé par un voyage au Kerala et un sac de curcuma rapporté pour des amis. Six ans plus tard, la petite boutique du centre-ville ne propose que des produits goûtés et choisis par Colette.</p>
+    <a class="lien" href="histoire.html">Lire l'histoire de Colette<i data-icone="chevron"></i></a>
+  </section>
+
+  <!-- RECETTES (remplies par accueil.js) -->
+  <section class="sec">
+    <h2>Recettes</h2>
+    <div class="grid2" id="recettes"></div>
+    <a class="lien" href="recettes.html">Voir toutes les recettes<i data-icone="chevron"></i></a>
+  </section>
+
+</main>
+
+<div id="pied"></div>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/donnees.js"></script>
+<script src="assets/js/accueil.js"></script>
+</body>
+</html>

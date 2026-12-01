@@ -1,0 +1,50 @@
+/* CSS de la page Panier seulement. Valeurs dans reglages.css. */
+
+/* 1. Lignes du panier : séparées par un trait, espace-element de chaque côté */
+.count { margin-top:0; }
+.lignes > .ligne + .ligne { border-top:1px solid var(--couleur-trait); margin-top:var(--espace-element); padding-top:var(--espace-element); }
+.ligne { display:flex; gap:var(--espace-element); }
+.vignette { flex:none; width:72px; height:72px; text-decoration:none; }
+.vignette .ph { height:100%; }
+.infos-ligne { flex:1; min-width:0; }
+
+/* nom (info principale) et prix sur la même ligne ; format juste dessous (espace-lie) */
+.titre-row { display:flex; justify-content:space-between; align-items:baseline; gap:var(--espace-element); }
+.prix-ligne { flex:none; font-weight:700; }
+.format { display:block; color:var(--couleur-texte-doux); margin-top:var(--espace-lie); }
+
+/* quantité et « Retirer » : actions de la ligne */
+.actions-ligne { display:flex; justify-content:space-between; align-items:center; margin-top:var(--espace-element); }
+.quantite { display:flex; align-items:center; border:1px solid var(--couleur-contour); }
+.quantite button { width:var(--zone-tactile); height:var(--zone-tactile); border:0; background:var(--couleur-fond); font:inherit; font-size:var(--texte-grand); font-weight:700; cursor:pointer; }
+.quantite output { min-width:32px; text-align:center; font-weight:700; }
+.retirer { min-height:var(--zone-tactile); padding:0 var(--espace-element); border:1px solid var(--couleur-contour); background:var(--couleur-fond); font:inherit; font-weight:700; cursor:pointer; }
+
+.vide p { margin-bottom:var(--espace-element); }
+
+/* 2. Choix de réception : grandes zones à toucher, une par option */
+.choix { display:flex; flex-direction:column; align-items:flex-start; gap:var(--espace-element); min-height:var(--zone-tactile); padding:var(--espace-element); border:1px solid var(--couleur-contour); cursor:pointer; }
+.choix-liste { display:grid; grid-template-columns:1fr 1fr; gap:var(--espace-element); }
+.choix input { width:22px; height:22px; flex:none; margin:0; }
+.choix > span { display:block; }
+.choix b { display:block; }
+.choix .detail { display:block; color:var(--couleur-texte-doux); margin-top:var(--espace-lie); }
+.choix:has(input:checked) { border-width:2px; background:var(--couleur-carte); }   /* choix visible */
+
+/* 3. Récapitulatif : libellé à gauche, montant à droite */
+.recap { display:flex; justify-content:space-between; padding:var(--espace-lie) 0; }
+.recap.total { border-top:2px solid var(--couleur-contour); margin-top:var(--espace-lie); padding-top:var(--espace-element); font-size:var(--texte-grand); font-weight:700; }
+.recap.total + .btn { margin-top:var(--espace-groupe); }
+
+/* Carnet : vignettes en petits timbres, avec le tampon « dans le panier » */
+.vignette { position:relative; display:block; }
+.vignette .timbre { display:block; height:100%; }
+.vignette .tampon.ajout { width:46px; height:46px; left:auto; right:-10px; bottom:-10px; }
+.retirer { display:inline-flex; align-items:center; gap:6px; border-radius:6px; border-width:2px; }
+.retirer svg { width:18px; height:18px; color:var(--couleur-accent); }
+.titre-row b { font-family:var(--police-titre); }
+.choix { border-width:2px; border-radius:8px; background:var(--couleur-fond); }
+.choix:has(input:checked) { border-color:var(--couleur-principale); background:var(--couleur-curcuma-clair); box-shadow:0 0 0 2px var(--couleur-principale); }
+.choix input { accent-color:var(--couleur-principale); }
+.quantite { border-width:2px; border-radius:6px; overflow:hidden; }
+.recap.total { border-top-color:var(--couleur-principale); font-family:var(--police-titre); }

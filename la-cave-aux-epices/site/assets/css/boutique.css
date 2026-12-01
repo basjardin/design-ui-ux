@@ -1,0 +1,19 @@
+/* CSS de la page Boutique seulement. Valeurs dans reglages.css. */
+
+/* Carte produit :
+   photo ─ espace-element ─ nom + voir ─ espace-lie ─ prix ─ espace-element ─ bouton
+   (nom et prix vont ensemble : plus proches ; entre deux cartes : espace-groupe, plus grand) */
+.prod { border:0; border-radius:8px; overflow:hidden; box-shadow:0 4px 14px rgba(36,31,69,.14); background:var(--couleur-carte); padding:0 0 var(--marge-carte); display:flex; flex-direction:column; }
+.prod .card { display:block; margin:var(--marge-carte) var(--marge-carte) 0; --fond-timbre:var(--couleur-carte); --papier-timbre:var(--couleur-timbre); } /* photo dans un timbre */
+.prod > :not(.card) { margin-inline:var(--marge-carte); } /* le reste garde une marge */
+.prod .nom { display:block; margin-top:var(--espace-element); }
+.prod .name-row { display:flex; justify-content:space-between; align-items:baseline; gap:var(--espace-lie); margin-top:var(--espace-lie); }
+.prod .origine-ligne { font-size:var(--texte-petit); color:var(--couleur-texte-doux); }
+.prod .price { display:block; color:var(--couleur-texte-doux); margin-top:var(--espace-lie); }
+.prod .btn { width:calc(100% - 2 * var(--marge-carte)); font:inherit; font-weight:700; cursor:pointer; margin-top:auto; }   /* boutons alignés en bas de chaque carte */
+.prod .btn[aria-pressed="true"] { background:var(--couleur-fond); color:var(--couleur-texte); border-style:dashed; } /* déjà dans le panier */
+
+/* Carnet : la liste est posée sur une page couleur curcuma ; chaque carte porte son tampon d'origine */
+.prod .card { position:relative; }
+.prod .nom { font:700 var(--texte-normal)/1.2 var(--police-titre); }
+.prod .price { font-weight:700; color:var(--couleur-texte); margin-bottom:var(--espace-element); }

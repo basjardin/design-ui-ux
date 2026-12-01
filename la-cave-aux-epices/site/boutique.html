@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique – La Cave aux Épices</title>
+<link rel="stylesheet" href="assets/css/reglages.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/boutique.css">
+</head>
+<body>
+
+<div id="entete"></div>
+
+<main>
+
+  <section class="sec curcuma">
+    <h1>Boutique</h1>
+
+    <!-- Filtres par catégorie (créés par boutique.js) -->
+    <h2>Filtrer par catégorie</h2>
+    <nav class="chips" id="filtres" aria-label="Filtrer par catégorie"></nav>
+
+    <div class="count" id="compte"></div>
+
+    <!-- Liste : les produits sont créés à partir du modèle ci-dessous, avec les données de donnees.js -->
+    <div class="grid2" id="liste"></div>
+
+    <!-- MODÈLE UNIQUE d'un produit : modifier ici change tous les produits -->
+    <template id="modele-produit">
+      <div class="prod">
+        <a class="card lien-produit" href="produit.html"><span class="timbre petit"><img class="ph" alt=""></span></a>
+        <b class="nom"></b>
+        <div class="name-row"><span class="origine-ligne"></span><a class="more lien-produit" href="produit.html">voir <i data-icone="chevron"></i></a></div>
+        <span class="price"></span>
+        <button type="button" class="btn pri add" aria-pressed="false">Ajouter au panier</button>
+      </div>
+    </template>
+  </section>
+
+</main>
+
+<div id="pied"></div>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/donnees.js"></script>
+<script src="assets/js/boutique.js"></script>
+</body>
+</html>

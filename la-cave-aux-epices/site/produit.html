@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche produit – La Cave aux Épices</title>
+<link rel="stylesheet" href="assets/css/reglages.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/produit.css">
+</head>
+<body>
+
+<div id="entete"></div>
+
+<main>
+
+  <!-- Présentation du produit (remplie par produit.js selon ?id=) -->
+  <section class="sec fiche">
+    <a class="retour more" href="boutique.html"><i data-icone="retour"></i> Retour à la boutique</a>
+    <div class="cadre-photo" id="cadre-photo"><div class="timbre"><img class="ph photo" id="photo" alt=""></div></div>
+    <h1 id="nom"></h1>
+    <div class="prix" id="prix"></div>
+    <p id="desc"></p>
+  </section>
+
+  <!-- Choix + achat -->
+  <section class="sec clair achat">
+    <h2>Votre choix</h2>
+
+    <fieldset class="formats">
+      <legend>Format</legend>
+      <div id="format"></div>
+    </fieldset>
+
+    <div class="ligne-quantite">
+      <span id="lib-quantite">Quantité</span>
+      <div class="quantite" role="group" aria-labelledby="lib-quantite">
+        <button type="button" id="moins" aria-label="Retirer un"><i data-icone="moins"></i></button>
+        <output id="qte">1</output>
+        <button type="button" id="plus" aria-label="Ajouter un"><i data-icone="plus"></i></button>
+      </div>
+    </div>
+
+    <button type="button" class="btn pri" id="ajouter" aria-pressed="false">Ajouter au panier</button>
+    <a class="btn" href="panier.html">Voir mon panier</a>
+  </section>
+
+  <!-- Infos : trois volets repliables, un seul ouvert à la fois (name="infos") -->
+  <section class="sec infos">
+    <h2>En savoir plus</h2>
+
+    <details name="infos" open>
+      <summary>Comment l'utiliser<span class="etat"><span class="si-ferme"><i data-icone="plus"></i> Ouvrir</span><span class="si-ouvert"><i data-icone="moins"></i> Fermer</span></span></summary>
+      <div class="contenu"><p class="main conseil">Le conseil de Colette</p><p id="usage"></p></div>
+    </details>
+
+    <details name="infos">
+      <summary>D'où il vient<span class="etat"><span class="si-ferme"><i data-icone="plus"></i> Ouvrir</span><span class="si-ouvert"><i data-icone="moins"></i> Fermer</span></span></summary>
+      <div class="contenu">
+        <div class="timbre"><img class="ph" id="photo-origine" alt=""></div>
+        <p id="origine" class="apres-photo"></p>
+        <a class="lien" href="histoire.html">Lire notre histoire<i data-icone="chevron"></i></a>
+      </div>
+    </details>
+
+    <details name="infos">
+      <summary>Une recette avec ce produit<span class="etat"><span class="si-ferme"><i data-icone="plus"></i> Ouvrir</span><span class="si-ouvert"><i data-icone="moins"></i> Fermer</span></span></summary>
+      <div class="contenu">
+        <a class="card" id="lien-recette" href="recettes.html">
+          <span class="timbre"><img class="ph" id="photo-recette" alt=""></span>
+          <b id="titre-recette"></b>
+        </a>
+        <a class="lien" href="recettes.html">Voir toutes les recettes<i data-icone="chevron"></i></a>
+      </div>
+    </details>
+  </section>
+
+</main>
+
+<div id="pied"></div>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/donnees.js"></script>
+<script src="assets/js/produit.js"></script>
+</body>
+</html>

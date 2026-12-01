@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notre histoire – La Cave aux Épices</title>
+<link rel="stylesheet" href="assets/css/reglages.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/histoire.css">
+</head>
+<body>
+
+<div id="entete"></div>
+
+<main>
+
+  <!-- Qui est Colette -->
+  <section class="sec">
+    <h1>Notre histoire</h1>
+    <div class="timbre portrait-timbre"><img class="ph portrait" src="assets/img/portrait.jpg" alt="Étagères d'épices dans une boutique"></div>
+    <p class="repere">Colette Vasseur · boutique ouverte depuis 6 ans</p>
+    <p>Ancienne cuisinière, Colette a toujours voyagé avec un carnet et un petit sac vide. Au retour d'un voyage au Kerala, ses amis lui réclament le curcuma qu'elle a rapporté. L'idée de la boutique est née ce jour-là.</p>
+    <p>Aujourd'hui encore, elle part chaque hiver rencontrer les producteurs. Elle ne vend que ce qu'elle a goûté sur place.</p>
+    <p class="main signature">Colette</p>
+  </section>
+
+  <!-- Une étape = le produit (info principale, en grand), puis son origine (info secondaire, en petit) -->
+  <section class="sec clair">
+    <h2>D'où viennent nos produits</h2>
+    <p>Trois rencontres qui ont façonné la boutique.</p>
+    <div class="etapes" id="etapes"></div>
+
+    <!-- MODÈLE UNIQUE d'une étape : modifier ici change toutes les étapes -->
+    <template id="modele-etape">
+      <a class="etape" href="produit.html">
+        <span class="timbre"><img class="ph photo" alt=""></span>
+        <h3 class="nom"></h3>
+        <p class="origine"></p>
+        <span class="lien">Voir le produit<i data-icone="chevron"></i></span>
+      </a>
+    </template>
+  </section>
+
+</main>
+
+<div id="pied"></div>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/donnees.js"></script>
+<script src="assets/js/histoire.js"></script>
+</body>
+</html>

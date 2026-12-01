@@ -1,0 +1,32 @@
+/* CSS de la page Recettes seulement. Valeurs dans reglages.css. */
+
+.liste { display:flex; flex-direction:column; gap:var(--espace-groupe); }
+
+/* Fiche = volet repliable.
+   photo ─ espace-element ─ titre + voir ─ espace-lie ─ durée */
+.recette { border:0; border-radius:8px; overflow:hidden; box-shadow:0 4px 14px rgba(36,31,69,.14); background:var(--couleur-carte); }
+.recette summary { display:block; cursor:pointer; list-style:none; padding-bottom:var(--marge-carte); }
+.recette summary::-webkit-details-marker { display:none; }
+.recette .photo { height:160px; border-width:0 0 1px; }           /* photo collée aux bords */
+.recette summary > :not(.photo) { margin-inline:var(--marge-carte); }
+
+.recette .titre-row { display:flex; justify-content:space-between; align-items:baseline; gap:var(--espace-lie); margin-top:var(--espace-element); }
+.recette .ouvrir { flex:none; font-weight:700; text-decoration:underline; }
+.recette .meta { display:block; color:var(--couleur-texte-doux); margin-top:var(--espace-lie); }
+
+.recette .contenu { padding:var(--marge-carte); border-top:1px solid var(--couleur-trait); background:var(--couleur-fond); }
+.recette .contenu h3:first-child { margin-top:0; }
+
+
+/* Carnet : photo en timbre dans la carte, note manuscrite de Colette */
+.recette { --fond-timbre:var(--couleur-carte); --papier-timbre:var(--couleur-timbre); }
+.recette summary > .timbre { margin-top:var(--marge-carte); }
+.recette:nth-child(odd) .timbre { transform:rotate(-1deg); }
+.recette:nth-child(even) .timbre { transform:rotate(1deg); }
+.recette .note-recette { display:block; margin-top:var(--espace-element); font-size:20px; }
+.recette .ouvrir > span { display:inline-flex; align-items:center; gap:2px; text-decoration:underline; text-decoration-color:var(--couleur-accent); text-decoration-thickness:2px; text-underline-offset:3px; }
+.recette .titre { font:700 var(--texte-grand)/1.2 var(--police-titre); }
+.recette[open] { box-shadow:0 0 0 3px var(--couleur-principale); }
+/* Ingrédient vendu à la boutique : zone de toucher agrandie par .more */
+.ingredients .more { white-space:nowrap; } /* nom du produit souligné + flèche : on voit que c'est lui qu'on ouvre */
+.ingredients li + li { margin-top:var(--espace-element); }

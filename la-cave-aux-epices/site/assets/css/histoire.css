@@ -1,0 +1,24 @@
+/* CSS de la page Notre histoire seulement. Valeurs dans reglages.css. */
+
+.portrait { height:260px; margin-bottom:var(--espace-element); }
+.repere { font-weight:700; }
+.photo { height:160px; }
+
+/* Étapes : séparées par espace-groupe ; à l'intérieur, espace-element puis espace-lie */
+.etapes { display:flex; flex-direction:column; gap:var(--espace-section); margin-top:var(--espace-groupe); }
+/* Étape = une carte entière cliquable (photo, nom, lien) */
+.etape { display:block; padding:var(--marge-carte); border-radius:8px; background:var(--couleur-carte); box-shadow:0 4px 14px rgba(36,31,69,.14); text-decoration:none; --fond-timbre:var(--couleur-carte); --papier-timbre:var(--couleur-timbre); }
+.etape:hover { box-shadow:0 0 0 3px var(--couleur-principale); }
+.etape .lien { margin-top:var(--espace-lie); }
+
+/* Hiérarchie : le produit (ce que le client mange) est l'info principale ; l'origine est secondaire */
+.etape h3 { font-size:var(--texte-grand); margin:var(--espace-element) 0 0; }
+.origine { color:var(--couleur-texte-doux); margin-top:var(--espace-lie); }
+
+/* Carnet */
+.portrait-timbre { transform:rotate(1.5deg); margin-bottom:var(--espace-element); }
+.portrait-timbre .portrait { margin:0; }
+.etape .timbre { transform:rotate(-1deg); }
+.etape:nth-child(even) .timbre { transform:rotate(1.2deg); }
+.etape h3 { font-weight:800; }
+.signature { margin-top:var(--espace-element); }

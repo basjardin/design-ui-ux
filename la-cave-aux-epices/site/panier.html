@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panier – La Cave aux Épices</title>
+<link rel="stylesheet" href="assets/css/reglages.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/panier.css">
+</head>
+<body>
+
+<div id="entete"></div>
+
+<main>
+
+  <!-- 1. Ce que j'achète -->
+  <section class="sec">
+    <h1>Mon panier</h1>
+    <div class="count" id="compte">0 article</div>
+
+    <div class="lignes" id="lignes"></div>
+
+    <!-- Panier vide : affiché seulement quand il n'y a plus d'article -->
+    <div class="vide" id="vide" hidden>
+      <p>Votre panier est vide.</p>
+      <a class="btn pri" href="boutique.html">Voir la boutique</a>
+    </div>
+
+    <!-- MODÈLE UNIQUE d'une ligne : modifier ici change toutes les lignes -->
+    <template id="modele-ligne">
+      <article class="ligne">
+        <a class="vignette" href="produit.html"><span class="timbre petit"><img class="ph" alt=""></span></a>
+        <div class="infos-ligne">
+          <div class="titre-row"><b class="nom"></b><span class="prix-ligne"></span></div>
+          <span class="format"></span>
+          <div class="actions-ligne">
+            <div class="quantite" role="group" aria-label="Quantité">
+              <button type="button" class="moins" aria-label="Retirer un"><i data-icone="moins"></i></button>
+              <output>1</output>
+              <button type="button" class="plus" aria-label="Ajouter un"><i data-icone="plus"></i></button>
+            </div>
+            <button type="button" class="retirer" aria-label="Retirer du panier">Retirer</button>
+          </div>
+        </div>
+      </article>
+    </template>
+  </section>
+
+  <!-- 2. Comment je le reçois -->
+  <section class="sec" id="bloc-reception">
+    <h2>Comment recevoir votre commande ?</h2>
+    <div class="choix-liste">
+    <label class="choix">
+      <input type="radio" name="reception" value="retrait" checked>
+      <span><b>Retrait en boutique</b><span class="detail">Gratuit · prêt sous 48 h</span></span>
+    </label>
+    <label class="choix">
+      <input type="radio" name="reception" value="envoi">
+      <span><b>Envoi à domicile</b><span class="detail">5,90 € · 3 à 5 jours</span></span>
+    </label>
+    </div>
+  </section>
+
+  <!-- 3. Combien je paie + valider -->
+  <section class="sec clair" id="bloc-total">
+    <h2>Récapitulatif</h2>
+    <div class="recap"><span>Articles</span><span id="sous-total"></span></div>
+    <div class="recap"><span id="lib-reception">Retrait en boutique</span><span id="prix-reception">Gratuit</span></div>
+    <div class="recap total"><span>Total</span><span id="total"></span></div>
+
+    <a class="btn pri" href="#">Valider ma commande</a>
+    <a class="btn" href="boutique.html">Continuer mes achats</a>
+  </section>
+
+</main>
+
+<div id="pied"></div>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/donnees.js"></script>
+<script src="assets/js/panier.js"></script>
+</body>
+</html>

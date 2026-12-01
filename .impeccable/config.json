@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "la-cave-aux-epices/site/boutique.html"
+        ],
+        "createdAt": "2026-12-01T20:36:36.983Z",
+        "reason": "assistant: <img> in <template> or filled at runtime by JS from donnees.js; screenshots show images rendered"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "la-cave-aux-epices/site/produit.html"
+        ],
+        "createdAt": "2026-12-01T20:36:37.102Z",
+        "reason": "assistant: <img> in <template> or filled at runtime by JS from donnees.js; screenshots show images rendered"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "la-cave-aux-epices/site/recettes.html"
+        ],
+        "createdAt": "2026-12-01T20:36:37.240Z",
+        "reason": "assistant: <img> in <template> or filled at runtime by JS from donnees.js; screenshots show images rendered"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "la-cave-aux-epices/site/histoire.html"
+        ],
+        "createdAt": "2026-12-01T20:36:37.366Z",
+        "reason": "assistant: <img> in <template> or filled at runtime by JS from donnees.js; screenshots show images rendered"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "la-cave-aux-epices/site/panier.html"
+        ],
+        "createdAt": "2026-12-01T20:36:37.502Z",
+        "reason": "assistant: <img> in <template> or filled at runtime by JS from donnees.js; screenshots show images rendered"
+      }
+    ]
+  }
+}

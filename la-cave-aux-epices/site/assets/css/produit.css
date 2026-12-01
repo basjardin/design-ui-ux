@@ -1,0 +1,54 @@
+/* CSS de la fiche produit seulement. Valeurs dans reglages.css. */
+
+.retour { display:inline-block; margin-bottom:var(--espace-element); }   /* zone de toucher agrandie via .more */
+.photo { aspect-ratio:1; width:100%; margin-bottom:var(--espace-element); }
+.fiche h1 { margin-bottom:var(--espace-lie); }                           /* nom et prix vont ensemble */
+.prix { font-size:var(--texte-grand); font-weight:700; margin-bottom:var(--espace-element); }
+
+/* Formulaire : étiquette collée à son champ (espace-lie),
+   champs séparés entre eux (espace-groupe), bouton à part (espace-groupe) */
+.formats { border:0; padding:0; }
+.formats legend, .ligne-quantite > span { display:block; padding:0; font-weight:700; margin-bottom:var(--espace-lie); }
+/* Formats : tous visibles, une case par format (nom à gauche, prix à droite) */
+#format { display:flex; flex-direction:column; gap:var(--espace-lie); }
+.format { display:flex; align-items:center; gap:var(--espace-element); min-height:52px; padding:0 var(--espace-element); border:2px solid var(--couleur-contour); border-radius:6px; background:var(--couleur-fond); cursor:pointer; }
+.format input { width:20px; height:20px; margin:0; accent-color:var(--couleur-principale); flex:none; }
+.format-nom { flex:1; }
+.format-prix { font-family:var(--police-titre); font-weight:700; font-variant-numeric:tabular-nums; }
+.format:has(input:checked) { background:var(--couleur-principale); color:#fff; }
+.format:has(input:checked) input { accent-color:var(--couleur-curcuma); }
+/* Quantité : étiquette au-dessus, comme Format */
+.ligne-quantite { margin-top:var(--espace-groupe); }
+.quantite { display:inline-flex; align-items:center; border:1px solid var(--couleur-contour); background:var(--couleur-fond); }
+.quantite button { width:var(--zone-tactile); height:var(--zone-tactile); border:0; background:var(--couleur-fond); font:inherit; font-size:var(--texte-grand); font-weight:700; cursor:pointer; }
+.quantite output { display:grid; place-items:center; height:var(--zone-tactile); background:var(--couleur-fond); min-width:48px; text-align:center; font-weight:700; font-size:var(--texte-grand); }
+
+/* Bouton ajouter : change de texte et de couleur une fois dans le panier */
+.achat .btn { width:100%; font:inherit; font-weight:700; cursor:pointer; }
+.achat #ajouter { margin-top:var(--espace-groupe); }
+.achat .btn[aria-pressed="true"] { background:var(--couleur-fond); color:var(--couleur-texte); border-style:dashed; }
+
+/* Volets repliables : séparés par espace-element, marge intérieure = espace-element (intérieur ≤ extérieur) */
+.infos details { border:1px solid var(--couleur-contour); margin-top:var(--espace-element); background:var(--couleur-fond); }
+.infos summary { display:flex; justify-content:space-between; align-items:center; gap:var(--espace-element); min-height:var(--zone-tactile); padding:0 var(--marge-carte); font-weight:700; font-size:var(--texte-grand); cursor:pointer; list-style:none; }
+.infos summary::-webkit-details-marker { display:none; }
+.infos details[open] summary { border-bottom:1px solid var(--couleur-trait); background:var(--couleur-carte); }
+.infos .contenu { padding:var(--marge-carte); }
+.infos .contenu .ph { height:120px; aspect-ratio:auto; }
+
+/* Carte recette */
+.card b { display:block; margin-top:var(--espace-element); }
+
+/* Carnet */
+.infos .contenu .timbre { display:block; transform:rotate(-1deg); }
+.infos .contenu .timbre + p { margin-top:var(--espace-element); }
+.infos .etat { flex:none; font:700 var(--texte-petit)/1 var(--police-texte); }
+.fiche .cadre-photo { position:relative; margin-bottom:var(--espace-element); }
+.fiche .cadre-photo .timbre { transform:rotate(-1.2deg); }
+.fiche .cadre-photo .photo { margin:0; }
+.fiche .tampon.origine { width:110px; height:110px; top:14px; right:14px; font-size:14px; }
+
+.conseil { margin-bottom:var(--espace-lie); }
+.quantite { border-width:2px; border-radius:6px; overflow:hidden; }
+.infos details { border-width:2px; border-radius:8px; overflow:hidden; }
+.infos summary { font-family:var(--police-titre); }

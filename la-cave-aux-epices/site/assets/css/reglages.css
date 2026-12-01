@@ -1,0 +1,52 @@
+/* ============================================================
+   RÉGLAGES : le seul fichier à ouvrir pour changer l'apparence.
+   Chaque valeur est utilisée partout dans le site.
+   Astuce : le bouton « Réglages » (en bas à droite de chaque page)
+   permet de tester ces valeurs à l'écran, puis de les copier ici.
+   ============================================================ */
+:root {
+  /* --- Couleurs : « le carnet de route de Colette » ---
+     Curcuma = la page de visa colorée (grandes surfaces).
+     Encre de tampon = le texte et les boutons.
+     Paprika = les tampons d'origine et l'enveloppe « par avion ». */
+  --couleur-texte:      #241f45;  /* encre de tampon indigo : texte principal */
+  --couleur-texte-doux: #5a5470;  /* texte secondaire (sur fond clair seulement) */
+  --couleur-fond:       #ffffff;  /* fond des pages */
+  --couleur-curcuma:    #e8a71b;  /* grandes surfaces colorées */
+  --couleur-curcuma-clair: #fcefcb; /* surfaces colorées plus calmes */
+  --couleur-principale: #2b2553;  /* boutons principaux, filtre actif */
+  --couleur-accent:     #b8341c;  /* paprika : tampons, bande « par avion » */
+  --couleur-contour:    #2b2553;  /* contours des boutons et de l'en-tête */
+  --couleur-trait:      #e3ddd0;  /* traits de séparation fins */
+  --couleur-photo:      #ead9b4;  /* fond d'une photo en chargement */
+  --couleur-pied:       #2b2553;  /* pied de page = couverture de passeport */
+  --couleur-carte:      #ffffff;  /* fond d'un produit dans la liste */
+  --couleur-timbre:     #e8a71b;  /* papier des timbres posés sur fond blanc (curcuma : bien visible) */
+
+  /* --- Polices (fichiers dans assets/fonts) --- */
+  --police-titre:  'Bricolage Grotesque', system-ui, sans-serif;  /* titres, tampons */
+  --police-texte:  'Atkinson Hyperlegible', system-ui, sans-serif; /* texte : conçue pour la lisibilité */
+  --police-main:   'Kalam', cursive;                                /* notes écrites à la main par Colette */
+
+  /* --- Tailles du texte (public 35–65 ans : base 16 px) --- */
+  --texte-petit:  13px;
+  --texte-normal: 16px;
+  --texte-grand:  20px;
+  --texte-titre:  30px;
+
+  /* --- Espaces : échelle à 4 niveaux (multiples de 4) ---
+     Règle 1 (proximité) : plus deux éléments sont liés, plus ils sont proches.
+     Règle 2 (intérieur ≤ extérieur) : l'espace dans un bloc est toujours
+              plus petit ou égal à l'espace autour de ce bloc.
+     Règle 3 (titres) : plus d'espace au-dessus d'un titre qu'en dessous.
+     Ne jamais écrire un espace en px dans les autres fichiers : utiliser ces variables. */
+  --espace-lie:      4px;  /* 1. deux infos qui vont ensemble : nom + prix, nom + origine, étiquette + champ */
+  --espace-element: 12px;  /* 2. éléments d'un même bloc : photo, texte, bouton ; sous un titre */
+  --espace-groupe:  24px;  /* 3. entre deux cartes, deux champs, deux groupes ; au-dessus d'un sous-titre */
+  --espace-section: 32px;  /* 4. haut et bas de chaque section */
+  --marge-page:     16px;  /* bord gauche et droit de l'écran */
+  --marge-carte:    12px;  /* marge dans le cadre d'une carte (≤ espace-groupe) */
+
+  /* --- Confort de toucher (ne pas descendre sous 44) --- */
+  --zone-tactile:   44px;
+}
